@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Book } from '../types/Book';
+import type { Book } from '../types/Book';
 
 const API_URL = 'http://localhost:5134/api/books';
 
